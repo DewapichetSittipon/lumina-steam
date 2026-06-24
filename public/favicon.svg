@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <!-- Dark background -->
+  <rect width="32" height="32" rx="8" fill="#0c0c16"/>
+
+  <!-- Subtle background glow -->
+  <circle cx="12" cy="16" r="12" fill="#8b5cf6" fill-opacity="0.08"/>
+
+  <defs>
+    <!-- Violet → Gold gradient -->
+    <linearGradient id="g" x1="6" y1="5" x2="22" y2="27" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c4b5fd"/>
+      <stop offset="52%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+
+    <!-- Glow filter -->
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- "L" lettermark with glow -->
+  <g filter="url(#glow)">
+    <!-- Vertical bar -->
+    <rect x="6" y="5" width="5" height="22" rx="2.5" fill="url(#g)"/>
+    <!-- Horizontal bar -->
+    <rect x="6" y="22" width="15" height="5" rx="2.5" fill="url(#g)"/>
+  </g>
+
+  <!-- Gold accent dot (steam particle) -->
+  <circle cx="24" cy="7" r="2.5" fill="#f59e0b" fill-opacity="0.9"/>
+  <circle cx="24" cy="7" r="2.5" fill="#f59e0b" fill-opacity="0.4" transform="scale(1.8) translate(-7.3 -3.2)"/>
+</svg>

@@ -1,0 +1,157 @@
+{
+  "nav": {
+    "features": "Features",
+    "pricing": "Pricing",
+    "faq": "FAQ",
+    "contact": "Contact",
+    "cta": "Get Started"
+  },
+  "hero": {
+    "badge": "Now in Beta",
+    "headline": "Power Your Growth with Lumina Steam",
+    "subtitle": "The all-in-one platform that helps modern teams automate workflows, gain deep insights, and scale faster than ever before.",
+    "primaryCta": "Start for Free",
+    "secondaryCta": "Watch Demo"
+  },
+  "features": {
+    "badge": "Why Lumina Steam",
+    "headline": "Everything your team needs to move fast",
+    "subtitle": "Built for high-growth teams that can't afford to slow down.",
+    "items": {
+      "performance": {
+        "title": "Lightning Performance",
+        "description": "Handles millions of operations per second without breaking a sweat. Your team stays fast at any scale."
+      },
+      "analytics": {
+        "title": "Smart Analytics",
+        "description": "AI-powered dashboards that surface actionable insights before you even think to ask."
+      },
+      "collaboration": {
+        "title": "Team Collaboration",
+        "description": "Real-time shared workspaces designed for distributed teams across time zones."
+      },
+      "security": {
+        "title": "Enterprise Security",
+        "description": "Bank-grade encryption and compliance certifications built in from day one."
+      },
+      "workflows": {
+        "title": "Custom Workflows",
+        "description": "Visual automation builder — connect your tools and eliminate repetitive tasks. No code required."
+      },
+      "support": {
+        "title": "Always-On Support",
+        "description": "24/7 expert support via live chat, email, and phone. We're here when it matters most."
+      }
+    }
+  },
+  "pricing": {
+    "badge": "Simple Pricing",
+    "headline": "One plan for every stage of growth",
+    "subtitle": "No hidden fees. Cancel anytime.",
+    "monthly": "Monthly",
+    "annually": "Annually",
+    "annualDiscount": "Save 20%",
+    "perMonth": "/mo",
+    "plans": {
+      "starter": {
+        "name": "Starter",
+        "features": {
+          "users": "Up to 5 users",
+          "workspaces": "1 workspace",
+          "storage": "5 GB storage",
+          "support": "Community support"
+        }
+      },
+      "pro": {
+        "name": "Pro",
+        "features": {
+          "users": "Up to 25 users",
+          "workspaces": "Unlimited workspaces",
+          "storage": "100 GB storage",
+          "analytics": "Advanced analytics",
+          "integrations": "50+ integrations",
+          "support": "Priority support"
+        }
+      },
+      "enterprise": {
+        "name": "Enterprise",
+        "features": {
+          "users": "Unlimited users",
+          "workspaces": "Unlimited workspaces",
+          "storage": "Unlimited storage",
+          "analytics": "Custom analytics",
+          "integrations": "Custom integrations",
+          "sla": "99.99% SLA uptime",
+          "support": "Dedicated account manager"
+        }
+      }
+    },
+    "cta": {
+      "start": "Get Started",
+      "contact": "Contact Sales"
+    },
+    "popular": "Most Popular",
+    "custom": "Custom",
+    "free": "Free"
+  },
+  "testimonials": {
+    "badge": "What teams say",
+    "headline": "Trusted by teams that move fast"
+  },
+  "faq": {
+    "badge": "FAQ",
+    "headline": "Questions? We have answers.",
+    "items": {
+      "free": {
+        "question": "How does the free plan work?",
+        "answer": "The Starter plan is completely free with no credit card required. You get access to core features for up to 5 users in a single workspace. Upgrade anytime when your team grows."
+      },
+      "switch": {
+        "question": "Can I switch plans at any time?",
+        "answer": "Yes. You can upgrade or downgrade your plan at any time. Upgrades take effect immediately. Downgrades are applied at the end of your current billing cycle."
+      },
+      "security": {
+        "question": "How is my data kept secure?",
+        "answer": "We use AES-256 encryption at rest and TLS 1.3 in transit. Our infrastructure is SOC 2 Type II certified and undergoes regular third-party security audits."
+      },
+      "integrations": {
+        "question": "Do you support custom integrations?",
+        "answer": "Pro plans include 50+ pre-built integrations with popular tools. Enterprise customers can request custom integrations through our developer API and dedicated solutions team."
+      },
+      "cancel": {
+        "question": "What happens when I cancel?",
+        "answer": "You can cancel anytime from your account settings. You'll retain access until the end of your current billing period. Your data is kept for 30 days after cancellation so you can export it."
+      },
+      "trial": {
+        "question": "Is there a free trial for Pro?",
+        "answer": "Yes! Pro comes with a 14-day free trial — no credit card required. You'll get access to all Pro features and can upgrade seamlessly at the end of your trial."
+      }
+    }
+  },
+  "contact": {
+    "badge": "Stay Updated",
+    "headline": "Be first to know what's coming",
+    "subtitle": "Join thousands of teams getting early access to new features, tips, and product updates.",
+    "emailPlaceholder": "Enter your work email",
+    "cta": "Subscribe",
+    "success": "You're on the list! We'll be in touch soon.",
+    "privacy": "No spam. Unsubscribe anytime."
+  },
+  "footer": {
+    "tagline": "Built for teams that move fast.",
+    "product": "Product",
+    "company": "Company",
+    "legal": "Legal",
+    "links": {
+      "features": "Features",
+      "pricing": "Pricing",
+      "changelog": "Changelog",
+      "about": "About",
+      "blog": "Blog",
+      "careers": "Careers",
+      "privacy": "Privacy Policy",
+      "terms": "Terms of Service"
+    },
+    "copyright": "© 2025 Lumina Steam. All rights reserved."
+  }
+}
